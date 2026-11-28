@@ -9,6 +9,7 @@
     <remote-id type="github">chemelli74/aiohpprinter</remote-id>
     <remote-id type="pypi">aiohpprinter</remote-id>
     <maintainer>
+	  <name>Simone CHEMELLI</name>
       <email>simone.chemelli@gmail.com</email>
     </maintainer>
   </upstream>
