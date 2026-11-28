@@ -18,7 +18,7 @@ RESTRICT="!test? ( test )"
 DOCS="README.md"
 
 RDEPEND="
-	~dev-python/aiohttp-3.10.0[${PYTHON_USEDEP}]
+	>=dev-python/aiohttp-3.10.0[${PYTHON_USEDEP}]
 "
 BDEPEND="
 	test? (

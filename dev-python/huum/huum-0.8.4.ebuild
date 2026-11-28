@@ -19,8 +19,8 @@ RESTRICT="!test? ( test )"
 DOCS="README.md"
 
 RDEPEND="
-	~dev-python/aiohttp-3.12.12[${PYTHON_USEDEP}]
-	~dev-python/mashumaro-3.16[${PYTHON_USEDEP}]
+	>=dev-python/aiohttp-3.12.12[${PYTHON_USEDEP}]
+	>=dev-python/mashumaro-3.16[${PYTHON_USEDEP}]
 "
 
 distutils_enable_tests pytest

@@ -19,7 +19,7 @@ KEYWORDS="amd64 arm arm64 x86"
 RDEPEND="
 	>=dev-python/bleak-0.19.0[${PYTHON_USEDEP}]
 	dev-python/bleak-retry-connector[${PYTHON_USEDEP}]
-	dev-pyton/construct[${PYTHON_USEDEP}]
+	dev-python/construct[${PYTHON_USEDEP}]
 	dev-python/dbus-fast[${PYTHON_USEDEP}]
 "
 
