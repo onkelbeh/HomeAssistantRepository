@@ -8,7 +8,5 @@
   <upstream>
     <remote-id type="github">kayloehmann/aerosmart-modbus</remote-id>
     <remote-id type="pypi">aerosmart-modbus</remote-id>
-    <maintainer>
-    </maintainer>
   </upstream>
 </pkgmetadata>

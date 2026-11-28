@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Async client for the Ecosmart price API (New Zealand wholesale electricity spot prices and forecasts)."
+DESCRIPTION="Ecosmart price API (New Zealand wholesale electricity spot prices and forecasts)"
 HOMEPAGE="https://github.com/ecosmart-nz/aioecosmart https://pypi.org/project/aioecosmart"
 
 LICENSE="MIT"

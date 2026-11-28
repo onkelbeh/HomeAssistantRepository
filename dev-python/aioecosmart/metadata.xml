@@ -9,6 +9,7 @@
     <remote-id type="github">ecosmart-nz/aioecosmart</remote-id>
     <remote-id type="pypi">aioecosmart</remote-id>
     <maintainer>
+      <name>Ecosmart New Zealand</name>
       <email>info@ecosmart.co.nz</email>
     </maintainer>
   </upstream>
