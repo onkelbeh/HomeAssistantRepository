@@ -16,6 +16,8 @@ SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
+	!dev-python/pydeako[${PYTHON_USEDEP}]
+	dev-python/zeroconf[${PYTHON_USEDEP}]
 "
 
 EPYTEST_PLUGINS=()
