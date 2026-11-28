@@ -18,7 +18,7 @@ RESTRICT="!test? ( test )"
 DOCS="README.md"
 RDEPEND="
 	>=dev-python/aiohttp-3.0.0[${PYTHON_USEDEP}]
-	~dev-python/pycryptodome-3.23.0[${PYTHON_USEDEP}]
+	>=dev-python/pycryptodome-3.23.0[${PYTHON_USEDEP}]
 "
 
 distutils_enable_tests pytest
