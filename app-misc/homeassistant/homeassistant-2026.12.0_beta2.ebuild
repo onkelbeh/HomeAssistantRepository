@@ -155,7 +155,7 @@ RDEPEND="${RDEPEND}
 	~dev-python/azure-kusto-ingest-4.5.1
 	~dev-python/coloredlogs-15.0.1
 	~dev-python/setuptools-84.0.0
-	~dev-python/cffi-2.0.0"
+	>=dev-python/cffi-2.0.0"
 
 # Module requirements from useflags
 RDEPEND="${RDEPEND}

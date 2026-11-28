@@ -310,3 +310,10 @@
  
  # backoff and python-backoff share the same package name
  # pin versions which are mostly compatible to each other
+@@ -288,4 +288,4 @@
+ 
+ # Pin cffi to 2.0.0 to avoid version mismatch with the pre-baked _cffi_backend in the base image.
+ # https://github.com/home-assistant/core/issues/175832
+-cffi==2.0.0
++cffi>=2.0.0
+
