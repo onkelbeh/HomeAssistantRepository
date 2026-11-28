@@ -9,6 +9,7 @@
     <remote-id type="github">newAM/idasen</remote-id>
     <remote-id type="pypi">idasen</remote-id>
     <maintainer>
+	  <name>Alex MARTENS</name>
       <email>alex+idasen@thinglab.org</email>
     </maintainer>
   </upstream>

@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="A modern, type-safe, async Python library for controlling LIFX lights"
 HOMEPAGE="https://github.com/Djelibeybi/lifx-async https://pypi.org/project/lifx-async"
 
-LICENSE="UPL 1.0"
+LICENSE="UPL-1.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 

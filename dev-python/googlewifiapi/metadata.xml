@@ -9,6 +9,7 @@
     <remote-id type="github">EReaso/GoogleWifiApi</remote-id>
     <remote-id type="pypi">googlewifiapi</remote-id>
     <maintainer>
+	  <name>Eddie REASONER</name>
       <email>eddie.reasoner@gmail.com</email>
     </maintainer>
   </upstream>

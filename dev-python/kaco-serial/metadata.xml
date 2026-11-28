@@ -9,6 +9,7 @@
     <remote-id type="github">g4bri3lDev/kaco-rs485</remote-id>
     <remote-id type="pypi">kaco-serial</remote-id>
     <maintainer>
+	  <name>g4bri3l.de<.name>
       <email>admin@g4bri3l.de</email>
     </maintainer>
   </upstream>

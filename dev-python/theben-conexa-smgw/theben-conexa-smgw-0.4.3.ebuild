@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="API for Theben Conexa 3.0 Smart Meter Gateway"
 HOMEPAGE="https://gitlab.com/michael.dluhosch/theben-conexa-smgw https://pypi.org/project/theben-conexa-smgw"
 
-LICENSE="GPL-3.0"
+LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 

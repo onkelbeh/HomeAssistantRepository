@@ -9,6 +9,7 @@
     <remote-id type="github">El1t3Mult1pl3x0r/rainbowminer-api-client</remote-id>
     <remote-id type="pypi">rainbowminer-api-client</remote-id>
     <maintainer>
+	  <name>El1t3Mult1pl3x0r</name>
       <email>55260508+El1t3Mult1pl3x0r@users.noreply.github.com</email>
     </maintainer>
   </upstream>

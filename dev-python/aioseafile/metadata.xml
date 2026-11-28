@@ -9,7 +9,7 @@
     <remote-id type="github">erwindouna/aioseafile</remote-id>
     <remote-id type="pypi">aioseafile</remote-id>
     <maintainer>
-      <name>Erwin Douna <e.douna@gmail.com></name>
+      <name>Erwin Douna</name>
       <email>e.douna@gmail.com</email>
     </maintainer>
   </upstream>

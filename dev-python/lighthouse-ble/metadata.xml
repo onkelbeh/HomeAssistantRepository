@@ -9,7 +9,8 @@
     <remote-id type="github">g4bri3lDev/lighthouse-ble</remote-id>
     <remote-id type="pypi">lighthouse-ble</remote-id>
     <maintainer>
-      <email>admin@g4bri3l.de</email>
+      <name>g4bri3l.de</name>
+	  <email>admin@g4bri3l.de</email>
     </maintainer>
   </upstream>
 </pkgmetadata>

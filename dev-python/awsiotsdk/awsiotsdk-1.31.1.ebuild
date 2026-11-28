@@ -9,7 +9,7 @@ inherit distutils-r1 pypi
 
 DESCRIPTION="AWS IoT SDK based on the AWS Common Runtime"
 HOMEPAGE="https://github.com/aws/aws-iot-device-sdk-python-v2 https://pypi.org/project/awsiotsdk/"
-SRC_URI="https://github.com/aws/aws-iot-device-sdk-python-v2/archive/refs/tags/v${PV}.tar.gz"
+SRC_URI="https://github.com/aws/aws-iot-device-sdk-python-v2/archive/refs/tags/v${PV}.tar.gz -> ${P}.gh.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"

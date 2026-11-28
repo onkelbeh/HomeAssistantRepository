@@ -8,7 +8,5 @@
   <upstream>
     <remote-id type="github">mosandlt/bosch-shc-camera-client</remote-id>
     <remote-id type="pypi">bosch-shc-camera-client</remote-id>
-    <maintainer>
-    </maintainer>
   </upstream>
 </pkgmetadata>

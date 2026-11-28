@@ -9,6 +9,7 @@
     <remote-id type="github">farmio/fronius-solarapi</remote-id>
     <remote-id type="pypi">fronius-solarapi</remote-id>
     <maintainer>
+	  <name>Matthias Alphart</name>
       <email>farmio@alphart.net</email>
     </maintainer>
   </upstream>

@@ -33,9 +33,3 @@ python_test() {
 }
 
 distutils_enable_tests pytest
-
-# include = ["motioneye_client/py.typed", "LICENSE"]
-src_prepare() {
-	sed '/include =/c\include = ["motioneye_client/py.typed"]' -i pyproject.toml || die
-	eapply_user
-}

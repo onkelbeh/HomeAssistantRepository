@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="Python library to control Vitesy devices"
 HOMEPAGE="https://github.com/chemelli74/aiovitesy https://pypi.org/project/aiovitesy"
 
-LICENSE="APache-2.0"
+LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 

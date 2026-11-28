@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="A library to create a command-line program from a function"
 HOMEPAGE="https://github.com/Lucretiel/autocommand https://pypi.org/project/autocommand"
 
-LICENSE="LGPL-3.0"
+LICENSE="LGPL-3"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 

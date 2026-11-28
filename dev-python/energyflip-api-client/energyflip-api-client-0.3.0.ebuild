@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="Client for EnergyFlip API"
 HOMEPAGE="https://github.com/DieEneSchrodinger/energyflip-client https://pypi.org/project/energyflip-api-client"
 
-LICENSE="Apache 2.0"
+LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 RDEPEND="

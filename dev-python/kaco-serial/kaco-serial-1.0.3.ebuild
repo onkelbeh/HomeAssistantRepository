@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Read KACO Powador xi-series inverters over RS485, locally or via an ESPHome serial proxy."
+DESCRIPTION="Read KACO Powador xi-series inverters over RS485, or via an ESPHome serial proxy"
 HOMEPAGE="https://github.com/g4bri3lDev/kaco-rs485 https://pypi.org/project/kaco-serial"
 
 LICENSE="Apache-2.0"

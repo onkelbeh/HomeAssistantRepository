@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="Async Python library for the Fronius Solar API (v0 and v1), built on aiohttp"
 HOMEPAGE="https://github.com/farmio/fronius-solarapi https://pypi.org/project/fronius-solarapi"
 
-LICENSE="GPL-3.0-or-later"
+LICENSE="GPL-3+"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
