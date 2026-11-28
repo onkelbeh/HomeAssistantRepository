@@ -11,7 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="Fetch your PTDevice information from the PTDevices servers"
 HOMEPAGE="https://pypi.org/project/aioptdevices"
 
-PATCHES=( "${FILESDIR}/${PN}-build-system.patch" )
+PATCHES=( "${FILESDIR}/${P}-build-system.patch" )
 LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
