@@ -2,6 +2,22 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+*xiaomi-ble-1.21.2-r1 (28 Nov 2026)
+
+  28 Nov 2026; Fco Javier Felix <ffelix@inode64.com>
+  -xiaomi-ble-1.21.2.ebuild, +xiaomi-ble-1.21.2-r1.ebuild:
+  import Crypto instead of Cryptodome
+
+  xiaomi-ble imports Cryptodome (pycryptodomex), which is not packaged,
+  while the ebuild depends on dev-python/pycryptodome, which provides the
+  same modules under the Crypto namespace. Without a pycryptodomex from
+  another overlay the import fails and Home Assistant cannot set up the
+  integration ("Setup failed for 'xiaomi_ble': Unable to import component:
+  No module named 'Cryptodome'"). Rewrite the imports and the dependency
+  in pyproject.toml to pycryptodome, as huawei-lte-api already does.
+
+  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
   19 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   -xiaomi-ble-1.16.1.ebuild:
   cleansing

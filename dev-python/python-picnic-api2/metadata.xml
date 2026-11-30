@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
-<pkgmetadata>
-  <upstream>
-    <remote-id type="github">codesalatdev/python-picnic-api</remote-id>
-    <remote-id type="pypi">python-picnic-api2</remote-id>
-  </upstream>
-</pkgmetadata>

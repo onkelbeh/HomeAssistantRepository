@@ -2,6 +2,12 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+*jsonrpc-websocket-4.0.0 (28 Nov 2026)
+
+  28 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  +jsonrpc-websocket-4.0.0.ebuild:
+  missing deps
+
   13 Jan 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   jsonrpc-websocket-3.1.1.ebuild:
   Happy new year

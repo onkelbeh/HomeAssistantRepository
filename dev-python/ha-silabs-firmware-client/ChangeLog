@@ -2,6 +2,21 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+*ha-silabs-firmware-client-0.4.0-r1 (27 Nov 2026)
+
+  27 Nov 2026; Fco Javier Felix <ffelix@inode64.com>
+  -ha-silabs-firmware-client-0.4.0.ebuild,
+  +ha-silabs-firmware-client-0.4.0-r1.ebuild:
+  set the version without setuptools-git-versioning
+
+  setuptools-git-versioning is not packaged, so the wheel was built as
+  version 0.0.0. Home Assistant's requirement check then rejects it (the
+  manifest asks for ha-silabs-firmware-client==0.4.0), so
+  homeassistant_hardware fails to set up, and ZHA with it. Set the
+  version from ${PV} and die if pyproject.toml no longer matches.
+
+  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
   19 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   -ha-silabs-firmware-client-0.3.0.ebuild:
   cleansing
