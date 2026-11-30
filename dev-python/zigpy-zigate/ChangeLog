@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -zigpy-zigate-0.13.4.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *zigpy-zigate-0.14.0 (09 May 2026)
 
   09 May 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

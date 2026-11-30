@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -resvg-py-0.3.3.ebuild, -resvg-py-0.3.4.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *resvg-py-0.5.0 (19 Sep 2026)
 
   19 Sep 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

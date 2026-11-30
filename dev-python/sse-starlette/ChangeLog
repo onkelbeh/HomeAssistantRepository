@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -sse-starlette-2.2.1.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *sse-starlette-3.0.0 (07 Nov 2026)
 
   07 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

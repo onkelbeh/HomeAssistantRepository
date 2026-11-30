@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -python-didl-lite-1.4.0.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *python-didl-lite-1.5.0 (07 Feb 2026)
 
   07 Feb 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

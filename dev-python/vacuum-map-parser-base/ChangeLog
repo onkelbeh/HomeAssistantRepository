@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -vacuum-map-parser-base-0.1.2.ebuild:
+  Cleaaaaaannnnsing !!!
+
   07 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   vacuum-map-parser-base-0.1.2.ebuild, vacuum-map-parser-base-0.1.5.ebuild:
   cleanup

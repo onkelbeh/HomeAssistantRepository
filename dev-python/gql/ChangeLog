@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -gql-3.5.0.ebuild, -gql-3.5.3.ebuild:
+  Cleaaaaaannnnsing !!!
+
   13 Jan 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   gql-3.5.0.ebuild, gql-3.5.3.ebuild, gql-4.0.0.ebuild:
   Happy new year

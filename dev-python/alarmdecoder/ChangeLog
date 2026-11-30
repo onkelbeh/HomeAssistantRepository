@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -alarmdecoder-1.13.12.ebuild:
+  Cleaaaaaannnnsing !!!
+
   19 Sep 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   alarmdecoder-1.13.12.ebuild, alarmdecoder-1.13.14.ebuild:
   cleanup

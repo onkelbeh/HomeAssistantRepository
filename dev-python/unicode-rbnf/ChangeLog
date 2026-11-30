@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -unicode-rbnf-2.3.0.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *unicode-rbnf-2.4.1 (28 Nov 2026)
 
   28 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

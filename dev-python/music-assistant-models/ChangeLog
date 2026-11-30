@@ -2,6 +2,11 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -music-assistant-models-1.1.152.ebuild,
+  -music-assistant-models-1.1.189.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *music-assistant-models-1.1.242 (28 Nov 2026)
 
   28 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

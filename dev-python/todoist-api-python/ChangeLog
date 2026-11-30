@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -todoist-api-python-3.1.0.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *todoist-api-python-4.0.1 (18 Nov 2026)
 
   18 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

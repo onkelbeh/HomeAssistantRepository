@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  30 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -miniaudio-1.61.ebuild:
+  Cleaaaaaannnnsing !!!
+
 *miniaudio-1.71 (06 Jul 2026)
 
   06 Jul 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
